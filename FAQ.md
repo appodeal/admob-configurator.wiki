@@ -13,13 +13,13 @@ This extension will create and sync Appodeal adunits in your Admob account.
 
 Click the extension button to open a popup menu.
 
-Select 1. Login to Appodeal and sign in (skip this step if you are already signed in).
+**Select 1**. Login to Appodeal and sign in (skip this step if you are already signed in).
 
-Select 2. Enable Admob reporting.
+**Select 2**. Enable Admob reporting.
 Login to your Google account if you are asked for it and click Enable Admob reporting one more time to start the process over again.
 Wait until your project is configured.
 You will see "Appodeal Revenue would like to: Have offline access". Press Accept button.
 Then you will see "Your Admob account has been successfully connected to Appodeal".
 
-Select 3. Sync Appodeal and Admob ad units.
+**Select 3**. Sync Appodeal and Admob ad units.
 Wait several minutes for report to finish.
