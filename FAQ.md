@@ -9,7 +9,7 @@ This extension will create and sync Appodeal adunits in your Admob account.
 5. To sync a new application you have to restart the 3rd step. If you are signed out from plugin, you have to perform step 1.
 6. Don't forget to login to your Admob account before synchronization. If you have several accounts, don't mix up them.
 
-Guide
+### Guide
 
 Click the extension button to open a popup menu.
 
